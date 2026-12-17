@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Ferrari 458 Championship</string>
+    <string name="title_activity_main">Ferrari 458 Championship</string>
+    <string name="package_name">com.bandiranjith.ferrari458</string>
+    <string name="custom_url_scheme">com.bandiranjith.ferrari458</string>
+</resources>
