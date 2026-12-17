@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Capacitor / Android generated & local files
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+
+# Logs & OS files
+npm-debug.log*
+.DS_Store
+Thumbs.db
